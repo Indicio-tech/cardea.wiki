@@ -6,7 +6,7 @@ Agenda:
 2. Linux Foundation Anti-Trust Policy
 3. Linux Foundation Code of Conduct
 4. Current Project Overview
-5. Demo (Slides)
+5. Demo
 6. Users Group Organization
 7. Cardea Project Goals
 
