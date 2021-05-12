@@ -9,6 +9,7 @@ Agenda:
 5. Demo
 6. Users Group Organization
 7. Cardea Project Goals
+8. Other business
 
 Items for next weeks agenda:
 
