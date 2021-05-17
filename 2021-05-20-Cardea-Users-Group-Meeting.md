@@ -1,19 +1,19 @@
 # Cardea Users Group Meeting
 **Agenda:**
 
-Welcome to Cardea Users Group!
+1. Welcome to Cardea Users Group!
 
-Review of Cardea Agents
+2. Review of Cardea Agents
 
-Health Issuer Enterprise Agent
+ a. Health Issuer Enterprise Agent
 
-Government Enterprise Agent
+ b. Government Enterprise Agent
 
-Mediator Agent
+ c. Mediator Agent
 
-Holder Mobile Agent
+ d. Holder Mobile Agent
 
-Verifier Mobile Agent
+ e. Verifier Mobile Agent
 
 Other business
 
