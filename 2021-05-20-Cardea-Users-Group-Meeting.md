@@ -5,15 +5,15 @@
 
 2. Review of Cardea Agents
 
- a. Health Issuer Enterprise Agent
+- Health Issuer Enterprise Agent
 
- b. Government Enterprise Agent
+- Government Enterprise Agent
 
- c. Mediator Agent
+- Mediator Agent
 
- d. Holder Mobile Agent
+- Holder Mobile Agent
 
- e. Verifier Mobile Agent
+- Verifier Mobile Agent
 
 Other business
 
