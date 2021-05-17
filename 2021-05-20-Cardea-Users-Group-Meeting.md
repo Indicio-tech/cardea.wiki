@@ -2,15 +2,23 @@
 **Agenda:**
 
 Welcome to Cardea Users Group!
+
 Review of Agents
+
 Health Issuer Enterprise Agent
+
 Government Enterprise Agent
+
 Mediator Agent
+
 Holder Mobile Agent
+
 Verifier Mobile Agent
 
 Other business
+
 Items for next weeks agenda:
+
 Schemas
 
 
