@@ -1,6 +1,6 @@
-Cardea Users Group Meeting
+# Cardea Users Group Meeting
 
-Agenda:
+**Agenda:**
 
 1. Welcome to Cardea Users Group!
 2. Linux Foundation Anti-Trust Policy
